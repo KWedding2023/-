@@ -1,3 +1,6 @@
+# Qiita記事
+https://qiita.com/suneo46/items/61942364cacfaa22c7f5
+
 # PHP Testing Practice 🧪
 
 PHPのテストコード(PHPUnit)を、**実際に手を動かしながら**学ぶための練習用リポジトリです。
