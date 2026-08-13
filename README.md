@@ -2,7 +2,6 @@
 https://qiita.com/suneo46/items/61942364cacfaa22c7f5
 
 # PHP Testing Practice 🧪
-
 PHPのテストコード(PHPUnit)を、**実際に手を動かしながら**学ぶための練習用リポジトリです。
 初学者向けに「読む→書く→確認する」の3ステップで段階的に構成されています。
 
@@ -66,17 +65,17 @@ composer install
 php-testing-practice/
 ├── composer.json
 ├── phpunit.xml
-├── README.md            ← このファイル
+├── README.md ← このファイル
 ├── src/
-│   ├── Calculator.php        (Step1: 完成済み・お手本)
-│   ├── StringHelper.php      (Step2: 一部未実装・演習)
-│   └── TaxCalculator.php     (Step3: 仕様のみ・応用演習)
+│ ├── Calculator.php (Step1: 完成済み・お手本)
+│ ├── StringHelper.php (Step2: 一部未実装・演習)
+│ └── TaxCalculator.php (Step3: 仕様のみ・応用演習)
 ├── tests/
-│   ├── CalculatorTest.php       (Step1: 完成済み・お手本)
-│   ├── StringHelperTest.php     (Step2: 一部未完成・演習)
-│   └── TaxCalculatorTest.php    (Step3: 空・応用演習)
+│ ├── CalculatorTest.php (Step1: 完成済み・お手本)
+│ ├── StringHelperTest.php (Step2: 一部未完成・演習)
+│ └── TaxCalculatorTest.php (Step3: 空・応用演習)
 └── docs/
-    └── ANSWERS.md         (演習の解答例。まずは自分で挑戦してから見てください)
+└── ANSWERS.md (演習の解答例。まずは自分で挑戦してから見てください)
 ```
 
 ---
@@ -109,9 +108,9 @@ php-testing-practice/
 1. `tests/StringHelperTest.php` 内のTODOコメントを読み、テストコードを完成させる
 2. 一度テストを実行し、失敗する(レッド)ことを確認する
 
-   ```bash
-   ./vendor/bin/phpunit --filter StringHelperTest
-   ```
+```bash
+./vendor/bin/phpunit --filter StringHelperTest
+```
 
 3. `src/StringHelper.php` の該当メソッドを実装する
 4. 再度テストを実行し、グリーンになるまで繰り返す
@@ -129,10 +128,10 @@ php-testing-practice/
 
 - メソッド名や引数の型は自由に設計してOKです(例: `calculate(int $price, float $taxRate): int` など)
 - 主な要件は以下の通りです
-  - 税抜き価格と税率を受け取り、税込み価格を返す
-  - 税率を指定しなかった場合は、10%(0.10)がデフォルトで適用される
-  - 計算結果の円未満は切り捨てる
-  - 価格にマイナスの値が渡された場合は、例外(`InvalidArgumentException`)を投げる
+- 税抜き価格と税率を受け取り、税込み価格を返す
+- 税率を指定しなかった場合は、10%(0.10)がデフォルトで適用される
+- 計算結果の円未満は切り捨てる
+- 価格にマイナスの値が渡された場合は、例外(`InvalidArgumentException`)を投げる
 
 **進め方のおすすめ(TDD):**
 
