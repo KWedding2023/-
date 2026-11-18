@@ -1,13 +1,13 @@
 # Qiita記事
 https://qiita.com/suneo46/items/61942364cacfaa22c7f5
 
-# PHP Testing Practice 🧪
+# PHP Testing Practice
 PHPのテストコード(PHPUnit)を、**実際に手を動かしながら**学ぶための練習用リポジトリです。
 初学者向けに「読む→書く→確認する」の3ステップで段階的に構成されています。
 
 ---
 
-## 🎯 このリポジトリで体験できること
+## このリポジトリで体験できること
 
 1. すでに書かれたテストコードを読んで、書き方のパターンに慣れる(Step1)
 2. 一部が未完成のテストコードを、自分で完成させる(Step2)
@@ -15,7 +15,7 @@ PHPのテストコード(PHPUnit)を、**実際に手を動かしながら**学�
 
 ---
 
-## 📦 セットアップ手順
+## セットアップ手順
 
 ### 前提条件
 
@@ -59,7 +59,7 @@ composer install
 
 ---
 
-## 📁 フォルダ構成
+## フォルダ構成
 
 ```
 php-testing-practice/
@@ -80,9 +80,9 @@ php-testing-practice/
 
 ---
 
-## 🪜 学習の進め方
+## 学習の進め方
 
-### ✅ Step1: お手本を読んで「型」を知る
+### Step1: お手本を読んで「型」を知る
 
 `src/Calculator.php` と `tests/CalculatorTest.php` をセットで開いてください。
 
@@ -93,12 +93,12 @@ php-testing-practice/
 ./vendor/bin/phpunit --filter CalculatorTest
 ```
 
-**🔥 発展課題**: `src/Calculator.php` の `add` メソッドの中身をわざと `$a + $b + 1` のように壊してみて、
+** 発展課題**: `src/Calculator.php` の `add` メソッドの中身をわざと `$a + $b + 1` のように壊してみて、
 テストを実行し直してください。どんなエラーメッセージが出るか確認したら、元に戻しましょう。
 
 ---
 
-### ✅ Step2: 一部未完成のテストコードを完成させる
+### Step2: 一部未完成のテストコードを完成させる
 
 `src/StringHelper.php` の `countVowels()` と `isPalindrome()` は未実装です。
 対応する `tests/StringHelperTest.php` にはTODOコメントとヒントが書かれています。
@@ -119,7 +119,7 @@ php-testing-practice/
 
 ---
 
-### ✅ Step3: 仕様書だけを見て、ゼロからTDDに挑戦する
+### Step3: 仕様書だけを見て、ゼロからTDDに挑戦する
 
 `src/TaxCalculator.php` と `tests/TaxCalculatorTest.php` はほぼ空の状態です。
 以下の**仕様**だけを頼りに、自分でテストコード→実装コードの順に書いてみてください。
@@ -146,7 +146,7 @@ php-testing-practice/
 
 ---
 
-## 🧭 全体のテストを実行する
+## 全体のテストを実行する
 
 各Stepを個別に実行するだけでなく、最後は全体を実行して確認しましょう。
 
@@ -158,7 +158,7 @@ php-testing-practice/
 
 ---
 
-## 📊 (発展)カバレッジを見てみる
+## (発展)カバレッジを見てみる
 
 Xdebug または PCOV がインストールされている環境では、以下のコマンドで
 「どれだけコードがテストされているか」を確認できます。
@@ -169,10 +169,8 @@ Xdebug または PCOV がインストールされている環境では、以下�
 
 ---
 
-## 💡 詰まったときは
+## 詰まったときは
 
 - まずエラーメッセージを最後まで読む(何を期待していて、実際は何だったのかが書かれています)
 - `docs/ANSWERS.md` を見る
 - `tests/CalculatorTest.php`(Step1)の書き方に立ち戻って比較してみる
-
-Happy Testing! 🐘
